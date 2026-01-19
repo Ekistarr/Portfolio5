@@ -1,0 +1,89 @@
+body{
+  background-image:url("1768508899568.jpg");
+  background-size:1000px 1000px;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+.caixa{
+  border:solid;
+  height:750px;
+  width:150px;
+  margin:-4px;
+  background:linear-gradient(120deg,#ddddb0,black);
+}
+h4{
+  margin-left:15px;
+}
+.cx2 img[src = "html.png"]{
+  height:50px;
+  width:50px;
+}
+.cx1 img[src = "Diego.jpg"]{
+  width:100px;
+  width:150px;
+  border-start-end-radius:50px;
+}
+.cx3{
+  height:50px;
+  width:50px;
+  margin-left:50px;
+  margin-top:-55px;
+}
+.cx4{
+  height:50px;
+  width:50px;
+  margin-left:95px;
+  margin-top:-52px;
+}
+h3{
+  margin-left:210px;
+  margin-top:-850px;
+}
+.cx5{
+  margin-left:50px;
+}
+a{
+  margin-left:30px;
+}
+.cx6{
+  margin-left:50px;
+}
+.a1{
+  margin-left:15px;
+}
+p{
+  margin:80px;
+  margin-top:-20px;
+  margin-left:200px;
+  font-family:monospace;
+  color:white;
+}
+hr{
+  border:solid black;
+  width:100px;
+}
+.h4-1{
+  margin-left:40px;
+  font-family:monospace;
+}
+.p1{
+  margin-left:-150px;
+  white-space:nowrap;
+  font-family:monospace;
+}
+.h4-2{
+  margin-left:35px;
+  font-family:monospace;
+}
+.p2{
+  margin-left:-135px;
+  font-family:monospace;
+}
+.h4-3{
+ margin-left:30px;
+ font-family:monospace;
+}
+.p3{
+  margin-left:-200px;
+  white-space:nowrap;
+}
